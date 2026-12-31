@@ -1,4 +1,4 @@
-# Python & Bash – DevOps Assignment 🐍
+# Python & Bash – DevOps Assignment 
 
 ## Project Overview
 
@@ -147,6 +147,5 @@ This assignment strengthened my programming fundamentals and provided a foundati
 
 ---
 
-**Domain:** Cloud & DevOps Engineering  
-**Programming Language:** Python  
+**Programming Language:** Python 
 **Operating System:** Ubuntu Linux
