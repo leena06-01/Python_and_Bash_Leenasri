@@ -1,0 +1,4 @@
+Welcome to Python File Handling!
+This is my DevOps assignment.
+I am learning how to write data into a file.
+Python makes file handling simple.
